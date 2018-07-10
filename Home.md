@@ -1,1 +1,1 @@
-Welcome to the EarthWithMagic wiki!
+Welcome to the Magical Life wiki!
